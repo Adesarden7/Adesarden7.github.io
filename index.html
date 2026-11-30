@@ -734,6 +734,66 @@
     }
 
     /* ==========================================================================
+       INSTITUTIONAL ENGAGEMENT MODELS & WHO WE SUPPORT
+       ========================================================================== */
+    .engagement-models-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .engagement-card {
+      background-color: var(--white);
+      border: 1px solid var(--border-light);
+      border-top: 4px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 1.6rem 1.45rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .engagement-tag {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #8A6D1B;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.4rem;
+    }
+
+    .engagement-card h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy-primary);
+      margin-bottom: 0.65rem;
+    }
+
+    .engagement-card p {
+      font-size: 0.92rem;
+      color: var(--text-primary);
+      line-height: 1.58;
+    }
+
+    .who-we-support-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.15rem;
+    }
+
+    .support-audience-card {
+      background-color: var(--white);
+      border: 1px solid var(--border-light);
+      border-left: 4px solid var(--navy-primary);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.3rem;
+      box-shadow: var(--shadow-sm);
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--navy-primary);
+    }
+
+    /* ==========================================================================
        7. PROPRIETARY MRR METHODOLOGY
        ========================================================================== */
     .mrr-intro {
@@ -1422,6 +1482,10 @@
       .competencies-grid {
         grid-template-columns: repeat(2, 1fr);
       }
+      .engagement-models-grid,
+      .who-we-support-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
       .mrr-stages-grid {
         grid-template-columns: repeat(2, 1fr);
       }
@@ -1466,6 +1530,8 @@
     @media (max-width: 640px) {
       .left-column-stack,
       .competencies-grid,
+      .engagement-models-grid,
+      .who-we-support-grid,
       .mrr-stages-grid,
       .themes-grid,
       .form-grid {
@@ -1563,7 +1629,10 @@
       <div>
         <div class="positioning-title">Government &amp; Institutional Capabilities</div>
         <div class="positioning-services">Training. Educational Programming. Facilitation. Curriculum Support. Institutional Consulting.</div>
-        <div style="font-size: 1.12rem; font-weight: 700; color: var(--navy-primary); margin-top: 0.45rem;"><span style="background-color: #FEF3C7; color: var(--navy-primary); padding: 0.12rem 0.45rem; border-radius: 3px; border: 1px solid #F59E0B;">ITQ Contract Number: 4400035611</span> | ITQ-79 Health | ITQ-328 SB Criminal Justice | ITQ-329 Health Small Business</div>
+        <div style="font-size: 1.05rem; font-weight: 700; color: var(--navy-primary); margin-top: 0.45rem;">
+          <span style="background-color: #FEF3C7; color: var(--navy-primary); padding: 0.12rem 0.45rem; border-radius: 3px; border: 1px solid #F59E0B;">Commonwealth ITQ Contract No.: 4400035611 (Dec 2, 2026 – Dec 31, 2027)</span>
+          | PA Supplier No.: 573044 | ITQ-79 — Training Services: Health | ITQ-328 SB — Training Services: Criminal Justice (DGS Certified Small Business Only) | ITQ-329 SB — Training Services: Health (DGS Certified Small Business Only)
+        </div>
       </div>
       <div class="positioning-motto">
         From Story to Reflection.<br />
@@ -1610,20 +1679,25 @@
             <div class="reg-group">
               <div class="reg-group-title">Commonwealth of Pennsylvania</div>
               <div class="reg-item">
-                <span class="reg-label">Service Provider Registration Number</span>
-                <span class="reg-code">0000573044</span>
+                <span class="reg-label">PA Supplier Number</span>
+                <span class="reg-code">573044 (0000573044)</span>
               </div>
               <div class="reg-item">
-                <span class="reg-label">SBA – Small Business</span>
-                <span class="reg-code">ID: 573044-2026-10-SB</span>
+                <span class="reg-label">PA DGS Small Business Certification ID</span>
+                <span class="reg-code">573044-2026-10-SB</span>
               </div>
               <div class="reg-item">
-                <span class="reg-label">MBC – Micro Business</span>
-                <span class="reg-code">ID: 573044-2026-10-MBC</span>
+                <span class="reg-label">Pennsylvania DGS Micro Business Certification ID</span>
+                <span class="reg-code">573044-2026-10-MBC</span>
               </div>
               <div class="reg-item">
                 <span class="reg-label">PA Certification Period</span>
                 <span class="reg-period">October 23, 2026 – October 23, 2028</span>
+              </div>
+              <div class="reg-item">
+                <span class="reg-label">Commonwealth Training Services ITQ Contract</span>
+                <span class="reg-code">4400035611</span>
+                <span class="reg-period">Valid: December 2, 2026 – December 31, 2027</span>
               </div>
             </div>
 
@@ -1640,7 +1714,7 @@
             </div>
 
             <div class="socioeconomic-note">
-              <strong>Socioeconomic Profile:</strong> Certified PA Small Business &amp; Micro Business. Self-represented Small Business, Small Disadvantaged Business (SDB), and Hispanic Minority Business Enterprise (MBE).
+              <strong>Socioeconomic Profile:</strong> Certified Pennsylvania DGS Small Business &amp; Pennsylvania DGS Micro Business. Self-represented Small Business, Small Disadvantaged Business (SDB), and Hispanic Minority Business Enterprise (MBE).
             </div>
           </aside>
         </div>
@@ -1754,24 +1828,24 @@
     <section class="section" aria-label="Pennsylvania ITQ Experience and Procurement Alignment">
       <div class="container">
         <div class="itq-panel">
-          <h3>Commonwealth of Pennsylvania ITQ contract number: 4400035611</h3>
+          <h3>Commonwealth of Pennsylvania Training Services ITQ Contract: 4400035611</h3>
           <p class="itq-intro">
-            BlueJay Phenomenal Group, LLC is structured for immediate state agency ordering through the Commonwealth of Pennsylvania Invitation to Qualify (ITQ) statewide contract. Contracting Officers can directly procure our certified training and educational services under the following categories (Contract Number: 4400035611):
+            BlueJay Phenomenal Group, LLC (PA Supplier Number: 573044) holds a fully executed Commonwealth of Pennsylvania Training Services ITQ contract (Contract Number: 4400035611; Valid From: December 2, 2026; Valid Through: December 31, 2027). Contracting Officers can procure services across all three confirmed awarded categories:
           </p>
           <div class="itq-grid">
             <div>
               <ul class="itq-codes-list">
                 <li>
-                  <strong>86000000-ITQ-328 [ITQ Contract Number: 4400035611]</strong>
-                  Training Services - Criminal Justice - DGS Certified Small Business
+                  <strong>ITQ-79 — Training Services: Health</strong>
+                  Contract Number: 4400035611 | Valid: December 2, 2026 – December 31, 2027 | PA Supplier Number: 573044
                 </li>
                 <li>
-                  <strong>86000000-ITQ-329 [ITQ Contract Number: 4400035611]</strong>
-                  Training Services - Health - DGS Certified Small Business
+                  <strong>ITQ-328 SB — Training Services: Criminal Justice (DGS Certified Small Business Only)</strong>
+                  Contract Number: 4400035611 | Valid: December 2, 2026 – December 31, 2027 | PA Supplier Number: 573044
                 </li>
                 <li>
-                  <strong>86000000-ITQ-79 [ITQ Contract Number: 4400035611]</strong>
-                  Training Services - Health
+                  <strong>ITQ-329 SB — Training Services: Health (DGS Certified Small Business Only)</strong>
+                  Contract Number: 4400035611 | Valid: December 2, 2026 – December 31, 2027 | PA Supplier Number: 573044
                 </li>
               </ul>
             </div>
@@ -1910,6 +1984,69 @@
     </section>
 
     <!-- ======================================================================
+         INSTITUTIONAL ENGAGEMENT MODELS
+         ====================================================================== -->
+    <section class="section section-alt" id="engagement-models" aria-labelledby="engagement-models-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Service Delivery Formats</span>
+          <h2 class="section-title" id="engagement-models-heading">Institutional Engagement Models</h2>
+        </div>
+
+        <div class="engagement-models-grid">
+          <article class="engagement-card">
+            <span class="engagement-tag">MODEL A</span>
+            <h3>Film-Based Learning Lab</h3>
+            <p>
+              A structured 75–90-minute facilitated educational experience combining the autobiographical film <em>Distorted Perception of Innocence</em>, Mirror Reflection &amp; Response (MRR) reflection, guided discussion, and practical application.
+            </p>
+          </article>
+
+          <article class="engagement-card">
+            <span class="engagement-tag">MODEL B</span>
+            <h3>Structured Educational Workshops</h3>
+            <p>
+              Facilitated educational sessions addressing decision-making, accountability, behavioral patterns, communication, problem-solving, and constructive engagement.
+            </p>
+          </article>
+
+          <article class="engagement-card">
+            <span class="engagement-tag">MODEL C</span>
+            <h3>Curriculum &amp; Program Development</h3>
+            <p>
+              Development and adaptation of educational content, learning modules, facilitation frameworks, and structured reflection activities designed to complement existing institutional programs and initiatives.
+            </p>
+          </article>
+        </div>
+
+        <p class="alignment-disclaimer" style="margin-top: 1.15rem;">
+          Institutions can engage BlueJay Phenomenal Group, LLC to deliver these educational and facilitation services; they are not clinical treatment, therapy, or formally credentialed clinical interventions.
+        </p>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         WHO WE SUPPORT
+         ====================================================================== -->
+    <section class="section" id="who-we-support" aria-labelledby="who-we-support-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Target Institutional Audiences</span>
+          <h2 class="section-title" id="who-we-support-heading">Who We Support</h2>
+        </div>
+
+        <div class="who-we-support-grid">
+          <div class="support-audience-card">Juvenile Justice and Diversion Programs</div>
+          <div class="support-audience-card">Alternative-to-Incarceration Providers</div>
+          <div class="support-audience-card">Corrections and Reentry Organizations</div>
+          <div class="support-audience-card">Restorative Justice Initiatives</div>
+          <div class="support-audience-card">Educational Institutions</div>
+          <div class="support-audience-card">State and Local Government Agencies</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
          7. PROPRIETARY MRR METHODOLOGY
          ====================================================================== -->
     <section class="section section-alt" id="methodology" aria-labelledby="methodology-heading">
@@ -1920,7 +2057,7 @@
         </div>
 
         <p class="mrr-intro">
-          Mirror Reflection &amp; Response (MRR) is a four-part reflective educational methodology developed by Axel Desarden. Designed for institutional classrooms, workshops, and facilitated group learning, MRR guides participants through a structured progression from personal awareness to accountable action.
+          Mirror Reflection &amp; Response (MRR) is a four-part reflective educational methodology developed by Axel Desarden. Designed for institutional classrooms, workshops, and facilitated group learning, MRR is a non-clinical educational and facilitated reflection methodology informed by Risk-Need-Responsivity (RNR) and Cognitive Behavioral Intervention (CBI) principles, guiding participants through a structured progression from personal awareness to accountable action.
         </p>
 
         <div class="mrr-stages-grid">
@@ -1964,7 +2101,7 @@
             <li>Pro-social decision-making</li>
           </ul>
           <p class="alignment-disclaimer">
-            MRR incorporates these evidence-aligned principles to structure educational engagement and complement established institutional programs. MRR is an educational and reflective facilitation methodology and does not constitute clinical therapy or medical treatment.
+            MRR is a non-clinical educational and facilitated reflection methodology informed by Risk-Need-Responsivity (RNR) and Cognitive Behavioral Intervention (CBI) principles. MRR is designed to complement existing educational, prevention, diversion, reentry, and intervention initiatives. It is not a substitute for clinical treatment, licensed therapy, or a formally credentialed CBI intervention.
           </p>
         </div>
       </div>
@@ -2041,7 +2178,7 @@
               <h3 class="exp-org">Avenues for Justice</h3>
               <div class="exp-sub">Alternative-to-Incarceration Program</div>
               <p class="exp-desc">
-                BlueJay provided criminal-justice-related training and facilitated learning using the Mirror Reflection &amp; Response (MRR) Methodology, cognitive-behavioral principles (CBI), and Risk-Need-Responsivity (RNR) alignment. The engagement included structured, trauma-informed sessions designed to help justice-involved participants examine behavioral patterns, personal accountability, and pro-social decision-making.
+                BlueJay delivered an educational screening and facilitated reflection session using the Mirror Reflection &amp; Response (MRR) Methodology, informed by cognitive-behavioral (CBI) and Risk-Need-Responsivity (RNR) principles. The engagement provided a structured, trauma-informed educational session supporting reflection on behavioral patterns, personal accountability, and decision-making.
               </p>
               <div class="exp-caps-title">Relevant Capabilities Demonstrated</div>
               <ul class="exp-caps-list">
@@ -2062,7 +2199,7 @@
               <h3 class="exp-org">Campbell University</h3>
               <div class="exp-sub">Norman Adrian Wiggins School of Law — Restorative Justice Clinic</div>
               <p class="exp-desc">
-                BlueJay delivered an invited educational presentation and facilitated discussion for Campbell University's Restorative Justice Clinic exploring narrative-based intervention, human behavior, accountability, restorative approaches, and reflection and educational engagement.
+                BlueJay delivered an invited educational presentation and facilitated discussion for Campbell University's Restorative Justice Clinic exploring narrative-based educational engagement, human behavior, accountability, restorative approaches, and structured reflection.
               </p>
               <div class="exp-caps-title">Relevant Capabilities Demonstrated</div>
               <ul class="exp-caps-list">
@@ -2079,11 +2216,11 @@
           <article class="exp-card">
             <img src="abington.snr.hs.JPG" alt="Youth development and prevention education workshop at Abington Senior High School" class="exp-card-media" loading="lazy" />
             <div class="exp-card-body">
-              <span class="exp-date-tag">2021 – 2024</span>
+              <span class="exp-date-tag">2022 – 2025</span>
               <h3 class="exp-org">Abington Senior High School</h3>
               <div class="exp-sub">Friends Against Alcohol and Drugs (FAAD)</div>
               <p class="exp-desc">
-                BlueJay's principal designed and delivered health-focused substance-misuse prevention education and youth development programming through Abington Senior High School's Friends Against Alcohol and Drugs (FAAD) Program. Workshops addressed substance-use awareness, risk reduction, decision-making, emotional literacy, and resilience.
+                During the 2022–2025 training period, BlueJay's principal designed and delivered health-focused substance-misuse prevention education and youth development programming through Abington Senior High School's Friends Against Alcohol and Drugs (FAAD) Program. Workshops addressed substance-use awareness, risk reduction, decision-making, emotional literacy, and resilience.
               </p>
               <div class="exp-caps-title">Relevant Capabilities Demonstrated</div>
               <ul class="exp-caps-list">
@@ -2130,7 +2267,7 @@
           <div class="capability-info">
             <h3>BlueJay Phenomenal Group, LLC — Official Capability Statement</h3>
             <p>
-              Download the complete, single-file institutional Capability Statement containing federal entity registration details (UEI &amp; CAGE), Pennsylvania Small Business and Micro Business certification numbers, verified NAICS/PSC/UNSPSC codes, core competencies, and relevant institutional experience.
+              Download the complete, single-file institutional Capability Statement containing federal entity registration details (UEI &amp; CAGE), Commonwealth of Pennsylvania Training Services ITQ contract details (4400035611), Pennsylvania DGS Small Business and Micro Business certification numbers, verified NAICS/PSC/UNSPSC codes, core competencies, and relevant institutional experience.
             </p>
             <div class="doc-meta">
               Document: Commonwealth of Pennsylvania Capability Statement.pdf • Direct Public Access (No Login Required)
@@ -2239,7 +2376,7 @@
           <div class="footer-ids">
             SAM.gov: REGISTERED &amp; ACTIVE<br />
             UEI: EG6QRC8YPEK8 | CAGE: 279D7<br />
-            PA Service Provider Reg. No.: 0000573044
+            PA Supplier No.: 573044 (0000573044) | ITQ Contract: 4400035611 (Dec 2, 2026 – Dec 31, 2027)
           </div>
         </div>
 
@@ -2268,7 +2405,7 @@
 
       <div class="footer-bottom">
         <span>&copy; 2026 BlueJay Phenomenal Group, LLC. All Rights Reserved.</span>
-        <span>Pennsylvania Certified Small Business (573044-2026-10-SB) &amp; Micro Business (573044-2026-10-MBC)</span>
+        <span>PA DGS Small Business Certification ID: 573044-2026-10-SB &amp; Pennsylvania DGS Micro Business Certification ID: 573044-2026-10-MBC</span>
       </div>
     </div>
   </footer>
@@ -2344,4 +2481,3 @@ ${message}`
   </script>
 </body>
 </html>
-```[cite: 1]
