@@ -1,213 +1,3 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BlueJay Phenomenal Group, LLC | Government Contracting &amp; Institutional Capabilities</title>
-  <meta name="description" content="Official Government Contracting and Institutional Capabilities profile for BlueJay Phenomenal Group, LLC (UEI: EG6QRC8YPEK8 | CAGE: 279D7). Pennsylvania Small &amp; Micro Business providing training facilitation, curriculum development, narrative-based educational programming, and institutional consulting." />
-  <style>
-    /* ==========================================================================
-       DESIGN SYSTEM & VARIABLES
-       ========================================================================== */
-    :root {
-      --navy-primary: #071B31;
-      --navy-secondary: #0A1228;
-      --navy-border: #173354;
-      --gold: #D4AF37;
-      --gold-light: #E8C96A;
-      --gold-muted: rgba(212, 175, 55, 0.14);
-      --white: #FFFFFF;
-      --bg-light: #F4F6F9;
-      --border-light: #DCE2EA;
-      --text-primary: #1C2938;
-      --text-muted: #64748B;
-      --success-bg: rgba(16, 185, 129, 0.15);
-      --success-text: #6EE7B7;
-      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-      --max-width: 1240px;
-      --radius: 6px;
-      --shadow-sm: 0 1px 3px rgba(7, 27, 49, 0.08);
-      --shadow-md: 0 4px 14px rgba(7, 27, 49, 0.08);
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      font-size: 16px;
-    }
-
-    body {
-      font-family: var(--font-sans);
-      color: var(--text-primary);
-      background-color: var(--white);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    img, video {
-      max-width: 100%;
-      display: block;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: 100%;
-      max-width: var(--max-width);
-      margin: 0 auto;
-      padding: 0 1.5rem;
-    }
-
-    /* ==========================================================================
-       1. TOP FEDERAL REGISTRATION HEADER
-       ========================================================================== */
-    .federal-header {
-      background-color: var(--navy-secondary);
-      color: var(--white);
-      border-bottom: 3px solid var(--gold);
-      padding: 1.25rem 0;
-    }
-
-    .federal-header-grid {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.25rem;
-    }
-
-    .entity-identity {
-      display: flex;
-      flex-direction: column;
-      gap: 0.35rem;
-    }
-
-    .entity-eyebrow {
-      font-size: 0.75rem;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--gold-light);
-    }
-
-    .entity-name {
-      font-size: 1.65rem;
-      font-weight: 800;
-      letter-spacing: 0.02em;
-      color: var(--white);
-      line-height: 1.2;
-    }
-
-    .sam-status-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background-color: var(--success-bg);
-      border: 1px solid rgba(110, 231, 183, 0.35);
-      color: var(--success-text);
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      padding: 0.25rem 0.65rem;
-      border-radius: 4px;
-      width: fit-content;
-      margin-top: 0.2rem;
-    }
-
-    .status-dot {
-      width: 8px;
-      height: 8px;
-      background-color: #10B981;
-      border-radius: 50%;
-    }
-
-    .federal-identifiers {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 1rem;
-      align-items: stretch;
-    }
-
-    .id-box {
-      background-color: var(--navy-primary);
-      border: 1px solid var(--navy-border);
-      border-left: 3px solid var(--gold);
-      padding: 0.65rem 1rem;
-      border-radius: var(--radius);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      min-width: 210px;
-    }
-
-    .id-label {
-      display: block;
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--gold-light);
-    }
-
-    .id-value {
-      font-family: var(--font-mono);
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--white);
-      letter-spacing: 0.04em;
-    }
-
-    .copy-btn {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      color: var(--white);
-      font-size: 0.72rem;
-      font-weight: 600;
-      padding: 0.3rem 0.55rem;
-      border-radius: 4px;
-      cursor: pointer;
-      transition: background-color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .copy-btn:hover {
-      background: var(--gold);
-      color: var(--navy-secondary);
-      border-color: var(--gold);
-    }
-
-    /* ==========================================================================
-       STICKY NAVIGATION & UTILITY BAR
-       ========================================================================== */
-    .utility-bar {
-      background-color: var(--navy-primary);
-      color: var(--white);
-      border-bottom: 1px solid var(--navy-border);
-      font-size: 0.85rem;
-      padding: 0.5rem 0;
-    }
-
-    .utility-inner {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 0.75rem;
-    }
-
-    .utility-contact {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
       gap: 1.25rem;
     }
 
@@ -269,8 +59,8 @@
 
     .nav-list a {
       display: block;
-      padding: 0.85rem 0.65rem;
-      font-size: 0.85rem;
+      padding: 0.85rem 0.55rem;
+      font-size: 0.82rem;
       font-weight: 600;
       color: var(--navy-primary);
       border-bottom: 2px solid transparent;
@@ -293,6 +83,189 @@
       font-weight: 600;
       font-size: 0.85rem;
       cursor: pointer;
+    }
+
+    /* ==========================================================================
+       NEW: DIAGONAL SPLIT BANNER (DIRECTLY BENEATH HEADER / NAVIGATION)
+       ========================================================================== */
+    .split-hero-banner {
+      position: relative;
+      width: 100%;
+      min-height: 410px;
+      background-color: var(--navy-secondary);
+      border-bottom: 3px solid var(--gold);
+      overflow: hidden;
+      display: block;
+    }
+
+    .split-pane {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      color: var(--white);
+      text-decoration: none;
+      transition: filter 0.25s ease, transform 0.25s ease;
+      cursor: pointer;
+    }
+
+    .split-pane:focus-visible {
+      outline: 3px solid var(--gold-light);
+      outline-offset: -3px;
+      z-index: 10;
+    }
+
+    /* Left Pane: Training & Facilitation */
+    .split-pane-left {
+      background:
+        linear-gradient(125deg, rgba(7, 27, 49, 0.90) 0%, rgba(10, 18, 40, 0.80) 100%),
+        url('bluejay-strategy-session.png') center center / cover no-repeat;
+      clip-path: polygon(0 0, 56% 0, 44% 100%, 0 100%);
+      z-index: 2;
+      justify-content: flex-start;
+      padding: 3rem 1.5rem 3rem max(2rem, calc((100vw - var(--max-width)) / 2 + 1.5rem));
+    }
+
+    .split-pane-left:hover {
+      filter: brightness(1.08);
+    }
+
+    /* Right Pane: Government Source & Supply */
+    .split-pane-right {
+      background:
+        linear-gradient(135deg, rgba(10, 18, 40, 0.92) 0%, rgba(15, 42, 74, 0.88) 55%, rgba(7, 27, 49, 0.94) 100%),
+        repeating-linear-gradient(
+          -45deg,
+          rgba(212, 175, 55, 0.04) 0px,
+          rgba(212, 175, 55, 0.04) 1px,
+          transparent 1px,
+          transparent 24px
+        );
+      clip-path: polygon(56% 0, 100% 0, 100% 100%, 44% 100%);
+      z-index: 1;
+      justify-content: flex-end;
+      text-align: right;
+      padding: 3rem max(2rem, calc((100vw - var(--max-width)) / 2 + 1.5rem)) 3rem 1.5rem;
+    }
+
+    .split-pane-right:hover {
+      filter: brightness(1.1);
+    }
+
+    /* Clean Gold Diagonal Divider Line */
+    .split-divider-line {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      background: linear-gradient(
+        to bottom right,
+        transparent calc(50% - 1.5px),
+        var(--gold) calc(50% - 1.5px),
+        var(--gold) calc(50% + 1.5px),
+        transparent calc(50% + 1.5px)
+      );
+      /* Match the exact 56% -> 44% diagonal slope across the full banner */
+      background: none;
+    }
+
+    .split-divider-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    .split-content {
+      max-width: 470px;
+      position: relative;
+      z-index: 4;
+    }
+
+    .split-eyebrow {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 0.65rem;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.45);
+      padding-bottom: 0.25rem;
+    }
+
+    .split-title {
+      font-size: 2rem;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: 0.02em;
+      color: var(--white);
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+    }
+
+    .split-subtitle {
+      font-size: 0.98rem;
+      color: rgba(255, 255, 255, 0.88);
+      margin-bottom: 1.5rem;
+      line-height: 1.5;
+    }
+
+    .split-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.65rem 1.25rem;
+      border-radius: 4px;
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      background-color: rgba(7, 27, 49, 0.55);
+      transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .split-pane:hover .split-cta {
+      background-color: var(--gold);
+      color: var(--navy-secondary);
+      transform: translateY(-1px);
+    }
+
+    /* Desktop Tooltip on Source & Supply Hover */
+    .split-tooltip {
+      position: absolute;
+      bottom: 1.5rem;
+      right: max(2rem, calc((100vw - var(--max-width)) / 2 + 1.5rem));
+      max-width: 340px;
+      background-color: var(--navy-secondary);
+      color: var(--white);
+      border: 1px solid var(--gold);
+      border-left: 3px solid var(--gold);
+      border-radius: 4px;
+      padding: 0.65rem 0.9rem;
+      font-size: 0.78rem;
+      line-height: 1.45;
+      text-align: left;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(6px);
+      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+      pointer-events: none;
+      z-index: 6;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .split-pane-right:hover .split-tooltip,
+      .split-pane-right:focus-visible .split-tooltip {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
     }
 
     /* ==========================================================================
@@ -1211,6 +1184,238 @@
     }
 
     /* ==========================================================================
+       NEW: GOVERNMENT SOURCE & SUPPLY SECTION
+       ========================================================================== */
+    .ss-section {
+      background-color: var(--white);
+      border-top: 4px solid var(--gold);
+      border-bottom: 1px solid var(--border-light);
+      padding: 4.25rem 0;
+    }
+
+    .ss-hero-intro {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 2.25rem;
+      align-items: start;
+      margin-bottom: 2.75rem;
+    }
+
+    .ss-lead-card {
+      background-color: var(--navy-primary);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      border-left: 4px solid var(--gold);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ss-lead-card h3 {
+      font-size: 0.95rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 0.75rem;
+    }
+
+    .ss-lead-card p {
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 0.75rem;
+      line-height: 1.55;
+    }
+
+    .ss-lead-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .ss-subsection {
+      margin-bottom: 3rem;
+    }
+
+    .ss-subsection:last-child {
+      margin-bottom: 0;
+    }
+
+    .ss-subhead {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--navy-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--border-light);
+      display: inline-block;
+    }
+
+    .ss-capabilities-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.15rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .ss-cap-card {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-light);
+      border-top: 3px solid var(--navy-primary);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.15rem;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--navy-primary);
+      line-height: 1.45;
+      transition: border-top-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .ss-cap-card:hover {
+      border-top-color: var(--gold);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ss-cap-num {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #8A6D1B;
+      margin-bottom: 0.35rem;
+    }
+
+    .ss-evaluation-note {
+      border-left: 4px solid var(--gold);
+      background-color: var(--bg-light);
+      padding: 0.95rem 1.25rem;
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--navy-primary);
+      border-radius: 0 var(--radius) var(--radius) 0;
+    }
+
+    .ss-categories-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .ss-cat-pill {
+      background-color: var(--white);
+      border: 1px solid var(--border-light);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 0.9rem 1rem;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--navy-primary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ss-class-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 1.5rem;
+      align-items: start;
+    }
+
+    .ss-primary-naics {
+      background-color: var(--navy-primary);
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.3rem;
+      border-left: 4px solid var(--gold);
+      margin-bottom: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.75rem;
+    }
+
+    .ss-primary-naics .code {
+      font-family: var(--font-mono);
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--gold-light);
+    }
+
+    .ss-primary-naics .label {
+      font-size: 0.98rem;
+      font-weight: 700;
+    }
+
+    .ss-primary-naics .note {
+      width: 100%;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    /* 5-Step Procurement Process */
+    .ss-process-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1rem;
+    }
+
+    .ss-step-card {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-light);
+      border-top: 3px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 1.25rem 1rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .ss-step-num {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #8A6D1B;
+      margin-bottom: 0.35rem;
+    }
+
+    .ss-step-title {
+      font-size: 0.92rem;
+      font-weight: 800;
+      color: var(--navy-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 0.5rem;
+      line-height: 1.3;
+    }
+
+    .ss-step-desc {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .ss-inquiry-card {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border-light);
+      border-top: 4px solid var(--navy-primary);
+      border-radius: var(--radius);
+      padding: 2rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ss-inquiry-card h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--navy-primary);
+      margin-bottom: 0.45rem;
+    }
+
+    .ss-inquiry-card > p {
+      font-size: 0.94rem;
+      color: var(--text-primary);
+      margin-bottom: 1.5rem;
+      max-width: 760px;
+    }
+
+    /* ==========================================================================
        12. CAPABILITY STATEMENT & PROCUREMENT DOCUMENTATION
        ========================================================================== */
     .capability-box {
@@ -1380,6 +1585,7 @@
       font-family: var(--font-sans);
       font-size: 0.92rem;
       color: var(--text-primary);
+      background-color: var(--white);
     }
 
     .form-group input:focus,
@@ -1479,7 +1685,9 @@
         grid-template-columns: 1fr 1fr;
         align-items: start;
       }
-      .competencies-grid {
+      .competencies-grid,
+      .ss-capabilities-grid,
+      .ss-categories-grid {
         grid-template-columns: repeat(2, 1fr);
       }
       .engagement-models-grid,
@@ -1489,12 +1697,47 @@
       .mrr-stages-grid {
         grid-template-columns: repeat(2, 1fr);
       }
+      .ss-process-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .ss-hero-intro,
+      .ss-class-grid {
+        grid-template-columns: 1fr;
+      }
       .experience-grid {
         grid-template-columns: 1fr;
+      }
+      .split-title {
+        font-size: 1.65rem;
       }
     }
 
     @media (max-width: 860px) {
+      /* Stack the Diagonal Split Banner cleanly on tablet & mobile */
+      .split-hero-banner {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+      }
+      .split-pane {
+        position: relative;
+        inset: auto;
+        clip-path: none !important;
+        padding: 2.5rem 1.5rem !important;
+        justify-content: flex-start !important;
+        text-align: left !important;
+      }
+      .split-pane-left {
+        border-bottom: 3px solid var(--gold);
+      }
+      .split-divider-svg,
+      .split-tooltip {
+        display: none !important;
+      }
+      .split-content {
+        max-width: 100%;
+      }
+
       .overview-grid,
       .catalyst-grid,
       .activation-proof-bar,
@@ -1530,6 +1773,9 @@
     @media (max-width: 640px) {
       .left-column-stack,
       .competencies-grid,
+      .ss-capabilities-grid,
+      .ss-categories-grid,
+      .ss-process-grid,
       .engagement-models-grid,
       .who-we-support-grid,
       .mrr-stages-grid,
@@ -1613,6 +1859,7 @@
       <ul class="nav-list" id="primary-nav-list">
         <li><a href="#overview">Overview</a></li>
         <li><a href="#capabilities">Company Capabilities</a></li>
+        <li><a href="#source-and-supply">Source &amp; Supply</a></li>
         <li><a href="#classifications">Procurement Classifications</a></li>
         <li><a href="#methodology">MRR Methodology</a></li>
         <li><a href="#catalyst">Cinematic Catalyst</a></li>
@@ -1622,6 +1869,43 @@
       </ul>
     </div>
   </nav>
+
+  <!-- ========================================================================
+       NEW: FULL-WIDTH DIAGONAL SPLIT BANNER
+       ======================================================================== -->
+  <section class="split-hero-banner" aria-label="BlueJay Phenomenal Group Primary Business Capabilities">
+    <!-- Left Side: Existing Capability -->
+    <a href="#overview" class="split-pane split-pane-left" aria-label="Explore Training and Facilitation">
+      <div class="split-content">
+        <span class="split-eyebrow">Established Institutional Division</span>
+        <h2 class="split-title">Training &amp; Facilitation</h2>
+        <p class="split-subtitle">
+          Narrative-based educational programming, Mirror Reflection &amp; Response (MRR) methodology, curriculum support, and institutional consulting.
+        </p>
+        <span class="split-cta">Explore Training &amp; Facilitation &rarr;</span>
+      </div>
+    </a>
+
+    <!-- Right Side: New Capability -->
+    <a href="#source-and-supply" class="split-pane split-pane-right" aria-label="Explore Government Source and Supply">
+      <div class="split-content">
+        <span class="split-eyebrow">Government Contracting Division</span>
+        <h2 class="split-title">Government Source &amp; Supply</h2>
+        <p class="split-subtitle">
+          Government Procurement Sourcing &amp; Supply Fulfillment
+        </p>
+        <span class="split-cta">Explore Source &amp; Supply &rarr;</span>
+      </div>
+      <div class="split-tooltip" role="tooltip">
+        Exploring government procurement? Proceed to BlueJay's Source &amp; Supply capabilities and procurement information.
+      </div>
+    </a>
+
+    <!-- Crisp Gold Diagonal Accent Line (Desktop Only) -->
+    <svg class="split-divider-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <line x1="56" y1="0" x2="44" y2="100" stroke="#D4AF37" stroke-width="0.4" />
+    </svg>
+  </section>
 
   <!-- Central Positioning Strip -->
   <div class="positioning-strip">
@@ -2254,6 +2538,221 @@
     </section>
 
     <!-- ======================================================================
+         NEW: GOVERNMENT SOURCE & SUPPLY DIVISION
+         ====================================================================== -->
+    <section class="ss-section" id="source-and-supply" aria-labelledby="ss-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Procurement Sourcing &amp; Supply Fulfillment</span>
+          <h2 class="section-title" id="ss-heading">GOVERNMENT SOURCE &amp; SUPPLY</h2>
+        </div>
+
+        <!-- Overview & Positioning -->
+        <div class="ss-hero-intro">
+          <div class="overview-copy">
+            <p>
+              BlueJay Phenomenal Group, LLC supports government and institutional procurement requirements through the sourcing and coordination of products from qualified manufacturers, wholesalers, distributors, and authorized suppliers.
+            </p>
+            <p>
+              We review individual procurement opportunities, identify appropriate supply sources, and coordinate fulfillment in accordance with solicitation requirements.
+            </p>
+            <p>
+              Our approach emphasizes responsive sourcing, competitive supplier pricing, procurement compliance, and dependable fulfillment coordination.
+            </p>
+          </div>
+
+          <aside class="ss-lead-card" aria-label="Sourcing and Fulfillment Business Model">
+            <h3>Operating Model</h3>
+            <p>
+              BlueJay Phenomenal Group, LLC operates as a government procurement sourcing and supply contractor.
+            </p>
+            <p>
+              Our model accommodates supplier-direct fulfillment, drop-shipping, and other delivery arrangements depending on individual solicitation requirements and confirmed supplier capabilities.
+            </p>
+          </aside>
+        </div>
+
+        <!-- Procurement Capabilities -->
+        <div class="ss-subsection">
+          <h3 class="ss-subhead">Procurement Capabilities</h3>
+          <div class="ss-capabilities-grid">
+            <div class="ss-cap-card"><span class="ss-cap-num">01</span>Government solicitation review and opportunity evaluation.</div>
+            <div class="ss-cap-card"><span class="ss-cap-num">02</span>Product and supplier sourcing.</div>
+            <div class="ss-cap-card"><span class="ss-cap-num">03</span>Manufacturer, wholesaler, and distributor coordination.</div>
+            <div class="ss-cap-card"><span class="ss-cap-num">04</span>Competitive pricing and quotation development.</div>
+            <div class="ss-cap-card"><span class="ss-cap-num">05</span>Procurement response and bid preparation.</div>
+            <div class="ss-cap-card"><span class="ss-cap-num">06</span>Supplier-direct and drop-ship fulfillment coordination.</div>
+            <div class="ss-cap-card"><span class="ss-cap-num">07</span>Delivery and logistical coordination.</div>
+            <div class="ss-cap-card"><span class="ss-cap-num">08</span>Opportunity-specific procurement support.</div>
+          </div>
+          <div class="ss-evaluation-note">
+            Each procurement opportunity is independently evaluated against solicitation requirements, supplier availability, pricing, delivery obligations, and fulfillment feasibility.
+          </div>
+        </div>
+
+        <!-- Product and Supply Categories -->
+        <div class="ss-subsection">
+          <h3 class="ss-subhead">Product and Supply Categories</h3>
+          <div class="ss-categories-grid">
+            <div class="ss-cat-pill">Hardware and commercial supplies</div>
+            <div class="ss-cat-pill">Service establishment equipment and supplies</div>
+            <div class="ss-cat-pill">Stationery and office supplies</div>
+            <div class="ss-cat-pill">Industrial and personal service paper products</div>
+            <div class="ss-cat-pill">Chemical and allied products</div>
+            <div class="ss-cat-pill">Safety and rescue equipment</div>
+            <div class="ss-cat-pill">Commercial hardware</div>
+          </div>
+          <p class="alignment-disclaimer">
+            Product sourcing and fulfillment are evaluated against individual procurement requirements; listed categories do not imply immediate stock availability.
+          </p>
+        </div>
+
+        <!-- Procurement Classifications (Source & Supply) -->
+        <div class="ss-subsection">
+          <h3 class="ss-subhead">Source &amp; Supply Procurement Classifications</h3>
+
+          <div class="ss-primary-naics">
+            <span class="code">425120</span>
+            <span class="label">Wholesale Trade Agents and Brokers</span>
+            <span class="note">Primary classification associated with BlueJay's sourcing and supplier-coordination business model, subject to the nature of each transaction.</span>
+          </div>
+
+          <div class="ss-class-grid">
+            <div class="code-category-block">
+              <div class="category-banner">
+                <span class="category-code-tag">Additional NAICS</span>
+                <span class="category-full-name">Supply &amp; Wholesale Categories</span>
+              </div>
+              <table class="classification-table" aria-label="Additional Source and Supply NAICS Codes">
+                <tbody>
+                  <tr>
+                    <td class="code-col">423710</td>
+                    <td class="desc-col">Hardware Merchant Wholesalers</td>
+                  </tr>
+                  <tr>
+                    <td class="code-col">423850</td>
+                    <td class="desc-col">Service Establishment Equipment and Supplies Merchant Wholesalers</td>
+                  </tr>
+                  <tr>
+                    <td class="code-col">424120</td>
+                    <td class="desc-col">Stationery and Office Supplies Merchant Wholesalers</td>
+                  </tr>
+                  <tr>
+                    <td class="code-col">424130</td>
+                    <td class="desc-col">Industrial and Personal Service Paper Merchant Wholesalers</td>
+                  </tr>
+                  <tr>
+                    <td class="code-col">424690</td>
+                    <td class="desc-col">Other Chemical and Allied Products Merchant Wholesalers</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="code-category-block">
+              <div class="category-banner">
+                <span class="category-code-tag">PSC</span>
+                <span class="category-full-name">Product Service Codes</span>
+              </div>
+              <table class="classification-table" aria-label="Source and Supply Product Service Codes">
+                <tbody>
+                  <tr>
+                    <td class="code-col">4240</td>
+                    <td class="desc-col">Safety and Rescue Equipment</td>
+                  </tr>
+                  <tr>
+                    <td class="code-col">5340</td>
+                    <td class="desc-col">Hardware, Commercial</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- Procurement Process -->
+        <div class="ss-subsection">
+          <h3 class="ss-subhead">Procurement Process</h3>
+          <div class="ss-process-grid">
+            <div class="ss-step-card">
+              <span class="ss-step-num">STEP 01</span>
+              <h4 class="ss-step-title">Solicitation Review</h4>
+              <p class="ss-step-desc">Evaluate the government's stated requirements, specifications, deadlines, and delivery obligations.</p>
+            </div>
+            <div class="ss-step-card">
+              <span class="ss-step-num">STEP 02</span>
+              <h4 class="ss-step-title">Supplier Identification</h4>
+              <p class="ss-step-desc">Identify qualified manufacturers, wholesalers, distributors, and appropriate supply sources.</p>
+            </div>
+            <div class="ss-step-card">
+              <span class="ss-step-num">STEP 03</span>
+              <h4 class="ss-step-title">Pricing &amp; Quotation</h4>
+              <p class="ss-step-desc">Evaluate supplier pricing, delivery costs, and other relevant procurement expenses.</p>
+            </div>
+            <div class="ss-step-card">
+              <span class="ss-step-num">STEP 04</span>
+              <h4 class="ss-step-title">Bid / Response Development</h4>
+              <p class="ss-step-desc">Prepare an opportunity-specific response aligned with solicitation requirements.</p>
+            </div>
+            <div class="ss-step-card">
+              <span class="ss-step-num">STEP 05</span>
+              <h4 class="ss-step-title">Fulfillment Coordination</h4>
+              <p class="ss-step-desc">Coordinate the approved supply and delivery arrangement in accordance with contract requirements.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dedicated Government Procurement Inquiry Form -->
+        <div class="ss-inquiry-card" id="source-supply-inquiry">
+          <h3>Government Procurement Inquiries</h3>
+          <p>
+            Contracting officers and procurement representatives are welcome to contact BlueJay Phenomenal Group, LLC regarding sourcing capabilities, product requirements, and potential procurement opportunities.
+          </p>
+          <form id="source-supply-inquiry-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="ss-name">Name *</label>
+                <input type="text" id="ss-name" name="name" required placeholder="Full Name" />
+              </div>
+              <div class="form-group">
+                <label for="ss-agency">Government Agency / Organization *</label>
+                <input type="text" id="ss-agency" name="agency" required placeholder="Agency or Organization Name" />
+              </div>
+              <div class="form-group">
+                <label for="ss-email">Email *</label>
+                <input type="email" id="ss-email" name="email" required placeholder="name@agency.gov" />
+              </div>
+              <div class="form-group">
+                <label for="ss-sol-num">Solicitation or Procurement Number (if applicable)</label>
+                <input type="text" id="ss-sol-num" name="solicitation_number" placeholder="e.g., IFB / RFQ Number" />
+              </div>
+              <div class="form-group">
+                <label for="ss-product">Product or Supply Requirements *</label>
+                <input type="text" id="ss-product" name="product_requirements" required placeholder="Item description or specification" />
+              </div>
+              <div class="form-group">
+                <label for="ss-quantity">Quantity</label>
+                <input type="text" id="ss-quantity" name="quantity" placeholder="Estimated quantity / units" />
+              </div>
+              <div class="form-group full-width">
+                <label for="ss-location">Required Delivery Location</label>
+                <input type="text" id="ss-location" name="delivery_location" placeholder="City, State, ZIP or Facility" />
+              </div>
+              <div class="form-group full-width">
+                <label for="ss-notes">Additional Information</label>
+                <textarea id="ss-notes" name="additional_info" rows="3" placeholder="Delivery deadline, special requirements, or attachment notes..."></textarea>
+              </div>
+              <div class="form-group full-width">
+                <button type="submit" class="btn-submit-inquiry">Compose Source &amp; Supply Inquiry to axel@bluejayphenomenal.com</button>
+              </div>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
          12. CAPABILITY STATEMENT & PROCUREMENT DOCUMENTATION
          ====================================================================== -->
     <section class="section" id="capability-statement" aria-labelledby="cap-statement-heading">
@@ -2372,7 +2871,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <h4>BlueJay Phenomenal Group, LLC</h4>
-          <p>Specialized professional services provider delivering training facilitation, narrative-based educational programming, curriculum development, and institutional consulting.</p>
+          <p>Specialized professional services provider delivering training facilitation, narrative-based educational programming, curriculum development, institutional consulting, and government procurement sourcing &amp; supply fulfillment.</p>
           <div class="footer-ids">
             SAM.gov: REGISTERED &amp; ACTIVE<br />
             UEI: EG6QRC8YPEK8 | CAGE: 279D7<br />
@@ -2385,6 +2884,7 @@
           <ul class="footer-links">
             <li><a href="#overview">Company Overview</a></li>
             <li><a href="#capabilities">Core Competencies</a></li>
+            <li><a href="#source-and-supply">Government Source &amp; Supply</a></li>
             <li><a href="#classifications">Procurement Classifications</a></li>
             <li><a href="#methodology">MRR Methodology</a></li>
             <li><a href="#catalyst">Cinematic Educational Catalyst</a></li>
@@ -2461,17 +2961,41 @@
 
           const subject = encodeURIComponent(`[Procurement Inquiry - ${type}] ${org}`);
           const body = encodeURIComponent(
-            `Point of Contact: ${name}
-` +
-            `Agency / Organization: ${org}
-` +
-            `Reply Email: ${email}
-` +
-            `Inquiry Category: ${type}
+            `Point of Contact: ${name}\n` +
+            `Agency / Organization: ${org}\n` +
+            `Reply Email: ${email}\n` +
+            `Inquiry Category: ${type}\n\n` +
+            `Scope / Details:\n${message}`
+          );
 
-` +
-            `Scope / Details:
-${message}`
+          window.location.href = `mailto:axel@bluejayphenomenal.com?subject=${subject}&body=${body}`;
+        });
+      }
+
+      // 4. Static-compatible Source & Supply Inquiry Form -> Pre-populated Mailto
+      const ssForm = document.getElementById('source-supply-inquiry-form');
+      if (ssForm) {
+        ssForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const name = document.getElementById('ss-name').value.trim();
+          const agency = document.getElementById('ss-agency').value.trim();
+          const email = document.getElementById('ss-email').value.trim();
+          const solNum = document.getElementById('ss-sol-num').value.trim();
+          const product = document.getElementById('ss-product').value.trim();
+          const quantity = document.getElementById('ss-quantity').value.trim();
+          const location = document.getElementById('ss-location').value.trim();
+          const notes = document.getElementById('ss-notes').value.trim();
+
+          const subject = encodeURIComponent(`[Source & Supply Inquiry] ${agency}${solNum ? ' - ' + solNum : ''}`);
+          const body = encodeURIComponent(
+            `Name: ${name}\n` +
+            `Government Agency / Organization: ${agency}\n` +
+            `Email: ${email}\n` +
+            `Solicitation / Procurement Number: ${solNum || 'N/A'}\n` +
+            `Product / Supply Requirements: ${product}\n` +
+            `Quantity: ${quantity || 'N/A'}\n` +
+            `Required Delivery Location: ${location || 'N/A'}\n\n` +
+            `Additional Information:\n${notes || 'None provided.'}`
           );
 
           window.location.href = `mailto:axel@bluejayphenomenal.com?subject=${subject}&body=${body}`;
